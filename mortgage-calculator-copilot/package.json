@@ -1,0 +1,23 @@
+{
+  "name": "mortgage-calculator",
+  "version": "1.0.0",
+  "description": "A simple mortgage calculator application.",
+  "main": "src/js/calculator.js",
+  "scripts": {
+    "test": "jest",
+    "start": "live-server public"
+  },
+  "keywords": [
+    "mortgage",
+    "calculator",
+    "finance"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "live-server": "^1.2.1"
+  },
+  "devDependencies": {
+    "jest": "^27.0.6"
+  }
+}
